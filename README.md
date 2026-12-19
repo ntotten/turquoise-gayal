@@ -1,4 +1,4 @@
-## Zuplo API
+## Zuplo APIs
 
 This is a Zuplo API that was created with
 [`create-zuplo-api`](https://zuplo.com/docs).
